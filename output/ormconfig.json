@@ -1,0 +1,13 @@
+[
+  {
+    "name": "default",
+    "type": "mysql",
+    "host": "10.2.98.5",
+    "port": 3306,
+    "username": "dba",
+    "password": "48*S_%6!iKp-%w||tQC",
+    "database": "",
+    "synchronize": false,
+    "entities": ["entities/*.js"]
+  }
+]

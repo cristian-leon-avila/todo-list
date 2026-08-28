@@ -1,0 +1,21 @@
+[
+  {
+    "resultsPath": "C:\\nest-2026\\todo-list\\output",
+    "pluralizeNames": false,
+    "noConfigs": false,
+    "convertCaseFile": "param",
+    "convertCaseEntity": "pascal",
+    "convertCaseProperty": "camel",
+    "convertEol": "CRLF",
+    "propertyVisibility": "none",
+    "lazy": false,
+    "activeRecord": false,
+    "generateConstructor": true,
+    "customNamingStrategyPath": "",
+    "relationIds": false,
+    "strictMode": "!",
+    "skipSchema": false,
+    "indexFile": false,
+    "exportType": "named"
+  }
+]
