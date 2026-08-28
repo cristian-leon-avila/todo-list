@@ -23,7 +23,7 @@
     "noFallthroughCasesInSwitch": false,
     "paths": {
       "@/*": ["src/*"],
-      "@common/*": ["src/common/*"]
+      "@users/*": ["src/users/*"]
     }
   }
 }
