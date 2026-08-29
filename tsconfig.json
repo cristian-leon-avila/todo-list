@@ -23,7 +23,9 @@
     "noFallthroughCasesInSwitch": false,
     "paths": {
       "@/*": ["src/*"],
-      "@users/*": ["src/users/*"]
+      "@users/*": ["src/users/*"],
+      "@shared/*": ["src/shared/*"],
     }
-  }
+  },
+  "exclude": ["node_modules", "test", "dist", "**/*spec.ts", "output"]
 }
